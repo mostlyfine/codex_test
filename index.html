@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>スクロールブロック崩し</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+        background: #0b1020;
+        color: #eef2ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .frame {
+        width: min(960px, 96vw);
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 12px;
+      }
+      canvas {
+        width: 100%;
+        height: auto;
+        background: radial-gradient(circle at top, #1f2b55 0%, #0b1020 65%);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        box-shadow: 0 10px 35px rgba(8, 10, 20, 0.6);
+      }
+      .help {
+        font-size: 14px;
+        color: rgba(238, 242, 255, 0.7);
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <header>
+        <h1>スクロールブロック崩し</h1>
+        <div id="status"></div>
+      </header>
+      <canvas id="game" width="900" height="600"></canvas>
+      <div class="help">
+        操作: マウス移動 または ← → / A D でバーを操作。バーがブロックに当たるか、ボールを落とすとアウト。
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
